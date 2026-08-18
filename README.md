@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/ahmetakyurt-zipmem-mcp-badge.png)](https://mseep.ai/app/ahmetakyurt-zipmem-mcp)
+
 # zipmem-mcp
 
 **Endless semantic memory for terminal AI agents — without the bloated context window.**
